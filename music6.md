@@ -5,3 +5,5 @@
 弊害：なし
 
 ラビィ！の声は各自適した場所で叫んでください。
+
+視聴→https://www.nicovideo.jp/watch/sm197081
