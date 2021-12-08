@@ -6,4 +6,6 @@
 
 弊害：なし
 
-視聴→https://www.nicovideo.jp/watch/sm583125
+視聴1→https://www.nicovideo.jp/watch/sm583125
+
+視聴2→https://www.nicovideo.jp/watch/sm613546
