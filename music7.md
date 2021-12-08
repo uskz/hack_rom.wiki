@@ -6,4 +6,4 @@
 
 弊害：なし
 
-うまくつなげたやつ→https://www.nicovideo.jp/watch/sm583125
+視聴→https://www.nicovideo.jp/watch/sm583125
