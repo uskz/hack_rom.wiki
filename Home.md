@@ -3,6 +3,7 @@
 * [[タイトル画面編集方法|smb_title_edit]]
 * [[Tワールドログ|smb_world_t]]
 * [[EXTRA MARIO BROS紹介|about_extra_mario_bros]]<-EMB_MAP.zip
+* [[改造マリオ合同製作|joint_work]]<-hrm.zip
 * [[AIR|air]]<-air.zip
 * [[飛べない鳥|air2]]<-air2.zip
 * [[マリオプラス|smb_plus]]<-SMario+.zip
