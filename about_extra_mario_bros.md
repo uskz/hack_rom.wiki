@@ -10,6 +10,9 @@ SUPER MARIO BROSに、メトロイドの要素を組み込んだATA氏製作の�
 
 ここではアドバイスと、作成した攻略MAPを置いておきます。
 
+## 入手先
+https://www.romhacking.net/hacks/369/
+
 ## アドバイス
 * ピーチ姫はどこ？
 
