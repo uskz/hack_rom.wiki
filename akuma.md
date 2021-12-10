@@ -1,5 +1,7 @@
 # 悪魔リオ
 
+難易度：★★★　裏技：★★★
+
 悪魔の技を駆使して進みます。
 
 ![akuma01](https://user-images.githubusercontent.com/68308403/145588520-86e95909-7853-4266-80f1-83fe41eb0078.gif)
