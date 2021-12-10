@@ -2,6 +2,8 @@
 
 ![MGS](https://user-images.githubusercontent.com/68308403/145588117-6ca22a4e-e6bb-4f05-b1aa-bb7d7e1c9724.gif)
 
+難易度：★　裏技：不使用
+
 ## 説教
 
 俺たちは伝えていかねばならない…それは、遺伝情報だけでは
